@@ -9,13 +9,16 @@ Quizzler is a dynamic True/False trivia desktop application built in Python usin
 
 ## 📸 Screenshots
 
-| Question View | End of Quiz |
-| --- | --- |
-| <img src="assets/screenshots/question-view.png" alt="Question View" width="250"> | <img src="assets/screenshots/end-of-quiz.png" alt="End of Quiz" width="250"> |
-
-| Correct Answer | Incorrect Answer |
-| --- | --- |
-| <img src="assets/screenshots/correct-answer.png" alt="Correct Answer" width="250"> | <img src="assets/screenshots/wrong-answer.png" alt="Incorrect Answer" width="250"> |
+<table align="center">
+  <tr>
+    <td align="center"><b>Question View</b><br><img src="assets/screenshots/question-view.png" alt="Question View" width="350"></td>
+    <td align="center"><b>End of Quiz</b><br><img src="assets/screenshots/end-of-quiz.png" alt="End of Quiz" width="350"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Correct Answer</b><br><img src="assets/screenshots/correct-answer.png" alt="Correct Answer" width="350"></td>
+    <td align="center"><b>Incorrect Answer</b><br><img src="assets/screenshots/wrong-answer.png" alt="Incorrect Answer" width="350"></td>
+  </tr>
+</table>
 
 ## ✨ Features
 
